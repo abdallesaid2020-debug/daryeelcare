@@ -1,0 +1,3 @@
+/uploads/lab-results/*
+!/uploads/lab-results/.gitkeep
+/database/daryeelcare_db.sql
